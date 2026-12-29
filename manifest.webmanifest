@@ -1,0 +1,9 @@
+{
+  "name": "REP DAYS",
+  "short_name": "REP DAYS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101426",
+  "theme_color": "#171b2d",
+  "icons": []
+}
