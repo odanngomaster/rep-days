@@ -1,5 +1,5 @@
-const CACHE_NAME = 'rep-days-v08-battle-party-quests-2';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/hero.svg', './assets/dungeon.svg', './assets/slime.svg', './assets/goblin.svg', './assets/dark-knight.svg', './assets/orc.svg', './assets/boss.svg', './assets/enemies/slime.png', './assets/enemies/goblin.png', './assets/enemies/dark-knight.png', './assets/enemies/orc.png'];
+const CACHE_NAME = 'rep-days-v12-area-system-1';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/hero.svg', './assets/dungeon.svg', './assets/slime.svg', './assets/goblin.svg', './assets/dark-knight.svg', './assets/orc.svg', './assets/boss.svg', './assets/enemies/slime.png', './assets/enemies/goblin.png', './assets/enemies/dark-knight.png', './assets/enemies/orc.png', './assets/companions/companion-1.svg', './assets/companions/companion-2.svg', './assets/companions/companion-3.svg', './assets/companions/companion-4.svg', './assets/areas/forest.svg', './assets/areas/desert.svg', './assets/areas/snowfield.svg', './assets/areas/volcano.svg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch', event => {
